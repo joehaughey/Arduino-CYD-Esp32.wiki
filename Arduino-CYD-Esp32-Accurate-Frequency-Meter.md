@@ -1,6 +1,6 @@
 I had a cheap yellow display from Aliexpress.  I had various experiences with displays,  I had a use case,  a frequency meter to convert frrequencies to hex and binary for future possabilities. I pursued this objective and got the thing to work after fidgetting with all kinds of code.
 ## 
-I found thati did not want another wifi conditional math circumventing my ideas and went for a more simple approach
+I found that i did not want another wifi conditional math circumventing my ideas and went for a more simple approach
 ### 
 A simple blue screen with three number fields was enough.  After some time i decided to enhance the screen to the arduino sketch i provide in the code
 
